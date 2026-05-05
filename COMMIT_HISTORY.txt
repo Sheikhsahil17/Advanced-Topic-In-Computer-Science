@@ -1,0 +1,62 @@
+commit b73592a40e4d4e8f335ba41b8ee9ce5195963611 (HEAD -> main)
+Author: Sheikhsahil17 <sahilchowdhury894@gmail.com>
+Date:   Tue May 5 03:22:38 2026 +0100
+
+    Add report generation and final report assets
+
+ docs/CPS6007_REPORT.pdf             | Bin 0 -> 5814997 bytes
+ scripts/generate_report.py          | 105 +++++++
+ scripts/generate_template_report.py | 602 ++++++++++++++++++++++++++++++++++++
+ 3 files changed, 707 insertions(+)
+
+commit f5bfa953d19aef82c24d6c5876004de04e2c8e65
+Author: Sheikhsahil17 <sahilchowdhury894@gmail.com>
+Date:   Tue May 5 03:22:29 2026 +0100
+
+    Build Streamlit dashboard for live fraud assessment
+
+ .streamlit/config.toml |   6 ++
+ app.py                 |   7 ++
+ src/app.py             | 235 +++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 248 insertions(+)
+
+commit 67863bcb098415a7b465c1d6174abfbfa2bec70d
+Author: Sheikhsahil17 <sahilchowdhury894@gmail.com>
+Date:   Tue May 5 03:22:20 2026 +0100
+
+    Add model evaluation and explanation outputs
+
+ data/arcis_transactions.csv                        | 12001 +++++++++++++++++++
+ models/model_bundle.joblib                         |   Bin 0 -> 8326258 bytes
+ results/graphs/latency_comparison.png              |   Bin 0 -> 50167 bytes
+ .../logistic_regression_confusion_matrix.png       |   Bin 0 -> 40156 bytes
+ .../logistic_regression_feature_importance.png     |   Bin 0 -> 69921 bytes
+ .../logistic_regression_precision_recall.png       |   Bin 0 -> 72565 bytes
+ results/graphs/model_quality_comparison.png        |   Bin 0 -> 54479 bytes
+ results/graphs/operational_tradeoff_table.png      |   Bin 0 -> 81691 bytes
+ results/graphs/random_forest_confusion_matrix.png  |   Bin 0 -> 37515 bytes
+ .../graphs/random_forest_feature_importance.png    |   Bin 0 -> 68521 bytes
+ results/graphs/random_forest_precision_recall.png  |   Bin 0 -> 66058 bytes
+ results/graphs/system_architecture.png             |   Bin 0 -> 75110 bytes
+ results/metrics/model_comparison.csv               |     4 +
+ results/metrics/summary.json                       |   131 +
+ src/evaluate.py                                    |   188 +
+ src/explain.py                                     |    83 +
+ 16 files changed, 12407 insertions(+)
+
+commit 4241a10371758413058a448345587974b8e6cd95
+Author: Sheikhsahil17 <sahilchowdhury894@gmail.com>
+Date:   Tue May 5 03:22:04 2026 +0100
+
+    Set up fraud detection training pipeline
+
+ .gitignore               |   5 ++
+ README.md                | 138 +++++++++++++++++++++++++++++++++++++++++++++++
+ requirements.txt         |   8 +++
+ scripts/build_project.py |  17 ++++++
+ src/__init__.py          |   1 +
+ src/config.py            |  43 +++++++++++++++
+ src/data_simulation.py   | 118 ++++++++++++++++++++++++++++++++++++++++
+ src/preprocessing.py     |  40 ++++++++++++++
+ src/train_models.py      | 138 +++++++++++++++++++++++++++++++++++++++++++++++
+ 9 files changed, 508 insertions(+)
